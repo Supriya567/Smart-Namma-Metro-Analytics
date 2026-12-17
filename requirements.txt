@@ -1,0 +1,6 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+ These are the main libraries used in your Python analysis. Add any other libraries your scripts actually import.
